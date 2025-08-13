@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "test": "npx playwright test",
+    "generate:otp": "node ./scripts/get-otp.mjs",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug"
+  },
+   "dependencies": {
+    "@estruyf/github-actions-reporter": "^1.8.0",
+    "@playwright/test": "^1.48.2",
+    "dotenv": "^16.3.1",
+    "otpauth": "^9.3.1",
+    "playwright-m365-helpers": "^0.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.1"
+  }
+}
