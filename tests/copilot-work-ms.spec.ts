@@ -7,17 +7,11 @@ test.describe("Copilot - work prompts from", () => {
 
   test.beforeAll(async ({ browser }) => {
     page = await browser.newPage();
-    /*await test.step('Load Copilot', async () => {
-    await page.goto("https://www.m365copilot.com", {
-      waitUntil: "domcontentloaded",
-    });
-  });*/
-
+    
     notebookName = `TestNotebook_${new Date()
       .toISOString()
       .replace(/[:.]/g, "-")
       .slice(0, -5)}`;
-    //setupCopilot({notebookName}, page);
   });
 
   test.afterAll(async () => {

@@ -10,7 +10,7 @@ export const runPrompt = async (
   });
 
   
-await page.waitForTimeout(35000);  
+await page.waitForTimeout(3500);  
 
 await base.step('Wait for Copilot div', async () => {
     // await page.waitForSelector('div[aria-label="M365 Copilot"]');
