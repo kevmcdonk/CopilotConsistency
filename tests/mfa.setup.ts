@@ -1,6 +1,7 @@
 import { test as setup } from "@playwright/test";
 import { AuthFile } from "../constants/AuthFile";
 import { login } from "playwright-m365-helpers";
+import { setupCopilot } from "../helpers/copilot";  
 
 /**
  * Login to Microsoft 365

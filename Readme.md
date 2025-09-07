@@ -4,7 +4,7 @@ M365 Copilot is ever evolving and improving but do you often miss the changes? T
 ## Path to awesome
 - npm i
 - create a copy and populate a .env file with your tenant, username and password
-- generate an OTP token using the command below - more details from the amazing Elio Struyf at https://www.eliostruyf.com/automating-microsoft-365-login-mfa-playwright-tests/
+- generate an OTP token using the command below - more details on setting it up from the amazing Elio Struyf at https://www.eliostruyf.com/automating-microsoft-365-login-mfa-playwright-tests/
     - npm run generate:otp -- <your OTP secret>
 - npm test or npm run test:ui
 
