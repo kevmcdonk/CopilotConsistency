@@ -112,7 +112,7 @@ export const addPromptToNotebook = async (
   // How do I select the menu item?
   console.log('Selecting menu item for prompt:', promptName);
   await page.reload();
-  page.waitForTimeout(5000);
+  await page.waitForTimeout(5000);
 
   const conversationButton = await page.locator('button[aria-label="Conversations"]').first();
 
@@ -124,9 +124,16 @@ export const addPromptToNotebook = async (
   }
 
   const latestConversationButton = conversationButton.locator('../div').nth(1).locator('div').locator('button').first();
-  await latestConversationButton.hover();
-
+  console.log('Latest conversation button:', await latestConversationButton.textContent());
   const latestConversationMoreButton = conversationButton.locator('../div').nth(1).locator('div').locator('button').nth(1);
+  console.log('Latest conversation button:', await latestConversationMoreButton.textContent());
+  
+  await latestConversationButton.click();
+  await latestConversationButton.hover();
+  await latestConversationButton.dispatchEvent('mouseover');
+  await page.waitForTimeout(300);
+  await latestConversationMoreButton.dispatchEvent('mouseover');
+  await page.waitForTimeout(300);
   await latestConversationMoreButton.click();
 
   // Add to notebook not showing correctly
